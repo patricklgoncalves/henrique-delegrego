@@ -2,7 +2,7 @@
 public class Usuario {
 
     char sexo;
-    String data;
+    String dataNascimento;
     String nome;
     String estadoCivil;
 
